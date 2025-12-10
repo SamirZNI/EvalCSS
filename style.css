@@ -75,6 +75,10 @@ body {
   margin-bottom: 40px;
 }
 
+.input2 {
+  border: none;
+}
+
 /* Bloc principal */
 .bloc-principal {
   display: flex; /* pour aligner les deux colonnes, de droite et gauche */
@@ -110,9 +114,15 @@ body {
   align-items: center;
 }
 
+.input1 {
+  border: none;
+  width: 100%;       /* l’input prend tout l’espace */
+  margin-left: 5px;  /* petit espace après l'image */
+}
+
 .icone-liste {
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   margin-right: 8px;
 }
 
@@ -126,8 +136,15 @@ body {
 .colonne-droite {
   flex: 1; /* même largeur que la liste */
   display: flex;
+  flex-wrap: nowrap; /* ne pas passer à la ligne */
   flex-direction: column;
   gap: 15px;
+}
+
+.input3 {
+  border: none;
+  width: 100%;       /* l’input prend tout l’espace */
+  margin-left: 5px;  /* petit espace après l'image */
 }
 
 /* Bas de page */
@@ -136,12 +153,17 @@ body {
   text-align: center;
 }
 
+.input4 {
+  border: none;
+}
+
 .fresque {
-  width: 85%;
+  width: 100%;
   display: block; /* pour que margin auto fonctionne */
   margin: 0 auto 15px; /* centrer et espacer du texte en dessous */
   border-radius: 40px;
   margin-top: 45px;
+  margin-bottom: -35px;
 }
 
 h2 {
@@ -152,7 +174,8 @@ h3 {
   font-size: 29px;
 }
 
-/* 📱 Adaptation pour écrans inférieurs à 900px */
+
+/* Adaptation pour écrans inférieurs à 900px */
 @media (max-width: 900px) {
 
   body {
